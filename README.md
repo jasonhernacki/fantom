@@ -1,5 +1,7 @@
 # FANTOM
-FANTOM (Foundation Attention Network for Transaction-Ordered Modeling) is an exploratory project I took on to get comfortable with building Foundation Models in the transaction/fraud space and to design a useful toolkit/set of functionality for optimizing a real-world solution. MD files were written by me including explanatory ones, the code is primarily written by claude however was significantly reworked (especially in regards to structure and readability). It's not perfect and a work in progress however the main concepts are all there and reviewed. 
+FANTOM (Foundation Attention Network for Transaction-Ordered Modeling) is an exploratory project I took on to get comfortable with the tools used for building/designing Foundation Models in the transaction/fraud space and to design a useful toolkit/set of functionality for optimizing a real-world solution. The data in the notebook is synthetic for infra instantiation purposes and the focus of this project was on exploring various functionalities rather than the technicalities of proper data preparation, evaluation and pipeline instantiation. 
+
+MD files were written by me including explanatory ones, the code is primarily written by claude however was significantly reworked (especially in regards to structure and readability). It's not perfect and a work in progress however the main concepts are all there and reviewed. 
 
 Fantom is made up of 3 primary pieces; as this is a work in progress, current only fantom_base is in sufficient state for public sharing.
 - `fantom_base`: A causal attention decoder with various inpute representations, context injection and routed multi-loss with gradient monitoring
