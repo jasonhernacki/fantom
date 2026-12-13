@@ -1,0 +1,9 @@
+# Install: pip install -r requirements.txt && pip install -e .
+# torch is the CUDA 12.8 build; for another CUDA version or CPU only, pick the wheel at https://pytorch.org/get-started/locally/
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1
+plotly==7.1.0
+jupyter==1.1.1
