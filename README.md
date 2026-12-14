@@ -41,3 +41,4 @@ https://github.com/intel/credit-card-fraud-detection
 A quick skim through fantom_base/02training.ipynb starting with the setting dictionaries and results gives the best initial picture at what is built/available. There are so many design choices to be made to fit a specific problem however this should give a good starting baseline after tweaking input data, settings and sampling techniques. (data not included)
 
 As this was created independently any feedback is much appreciated!
+Email: jasonhernacki@gmail.com
